@@ -64,7 +64,8 @@ a lo largo del desarrollo del curso.
 talaveraster-jpg
 
 ##Contribucion
-Contributors
+Insights - Contributors
+Insights Contributors
 
 
 

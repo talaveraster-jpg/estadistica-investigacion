@@ -2,3 +2,6 @@
 .Rproj.user
 *.RData
 *.Ruserdata
+
+*.log
+~$*.docx
